@@ -19,7 +19,7 @@ Com Python 3.12 e terminal do macOS ou Linux, execute os comandos abaixo. Se já
 ```bash
 git clone https://github.com/LeoGomes0919/mvp-engenharia-sistemas-inteligentes.git
 cd mvp-engenharia-sistemas-inteligentes
-python3.12 -m venv .venv
+python -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m pytest -q
