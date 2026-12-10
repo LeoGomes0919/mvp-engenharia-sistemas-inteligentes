@@ -8,9 +8,9 @@ PUC-Rio · Qualidade de Software, Segurança e Sistemas Inteligentes
 
 Aplicação acadêmica que distingue Cammeo de Osmancik usando sete medidas de imagens segmentadas. O usuário pode digitar as medidas ou carregar duas amostras de referência. A imagem do grão é ilustrativa. Não há envio de fotos, persistência das entradas ou treinamento durante uma requisição.
 
-[Notebook com resultados](Grao.ipynb) · [Demonstração legendada de 41 segundos](https://github.com/LeoGomes0919/mvp-engenharia-sistemas-inteligentes/raw/refs/heads/main/Demo.mp4)
+[Notebook com resultados](Grao.ipynb)
 
-[![Aplicação classificando uma amostra de arroz como Osmancik](previa.png)](Demo.mp4)
+![Aplicação classificando uma amostra de arroz como Osmancik](previa.png)
 
 ## Executar localmente
 
