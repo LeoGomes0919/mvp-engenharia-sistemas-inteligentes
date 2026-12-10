@@ -1,0 +1,33 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f6f6ef;color:#193e35;font:16px Arial,sans-serif}
+header,main{width:min(1040px,92%);margin:auto}
+header,.bar,footer,.submit,.samples,strong{display:flex;align-items:center;justify-content:space-between}
+header{padding:20px 0;border-bottom:1px solid #d6ddd2;font-size:14px}
+strong{font: bold 30px Georgia;letter-spacing:-1px}
+i{background:#488259;width:17px;height:29px;border-radius:95% 10%;transform:rotate(16deg);margin-right:11px}
+h1,h2{font:normal 48px Georgia;letter-spacing:-1.7px;margin:30px 0 8px}
+p{margin:0;color:#54675f;line-height:1.5}
+section{display:grid;grid-template-columns:1.55fr 1fr;gap:22px;margin:24px 0}
+form,aside{padding:28px 32px;border-radius:22px}
+form{background:white;border:1px solid #dee4da}
+b{font-size:20px}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:none;background:transparent;font-weight:600;font-size:14px}
+.samples{justify-content:start;gap:10px;font-size:14px;margin:19px 0 24px}
+.samples button{background:#eaf1e7;border-radius:30px;padding:9px 15px}
+.samples button:hover,button:hover{color:#588043}
+#fields{display:grid;grid-template-columns:1fr 1fr;gap:17px 20px}
+label{font-size:14px;font-weight:bold}
+em{font:13px Arial;color:#65796e;float:right}
+input{display:block;border:1px solid #cfd9d1;border-radius:9px;padding:11px;width:100%;margin-top:7px;font:16px Arial;outline-color:#428264}
+.submit{width:100%;padding:12px 20px;background:#205640;color:white;border-radius:11px;margin-top:22px;font-size:16px}
+.submit:hover{background:#317459;color:white}
+.submit span{font-size:24px}
+aside{background:#143e34;color:#faf8e8;display:flex;flex-direction:column;justify-content:space-between;padding:36px}
+.tag{font:bold 12px Arial;letter-spacing:2px;color:#c4e1ae}
+svg{width:100%;margin:15px 0}
+small,aside p{color:#cedecc;font-size:15px}
+h2{font-size:36px;margin:9px 0 14px;letter-spacing:-1px}
+footer,a{font-size:13px;color:#556c60}
+footer{padding-bottom:20px}
+@media(max-width:800px){section{grid-template-columns:1fr}form,aside{padding:21px}h1{font-size:37px}svg{max-height:150px}header span{font-size:12px}.samples button{padding:8px}#fields{gap:14px 10px}label,em{font-size:12px}}

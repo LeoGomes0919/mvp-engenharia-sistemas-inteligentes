@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grão • Classificação de arroz</title>
+<link rel="stylesheet" href="/static/style.css">
+<script defer src="/static/app.js"></script>
+</head>
+<body>
+<header><strong><i></i>Grão</strong><span>Laboratório de classificação</span></header>
+<main>
+<h1>Qual é a variedade?</h1>
+<p>Informe as medidas de um grão de arroz ou carregue uma amostra para testar.</p>
+<section>
+<form id="form">
+<div class="bar"><b>Medidas do grão</b><button type="reset">Limpar</button></div>
+<div class="samples">Exemplos <button type="button" id="a">Amostra A</button><button type="button" id="b">Amostra B</button></div>
+<div id="fields"></div>
+<button class="submit">Classificar grão <span>→</span></button>
+</form>
+<aside>
+<div class="tag">RESULTADO DA ANÁLISE</div>
+<svg viewBox="0 0 320 180" role="img" aria-label="Ilustração de um grão de arroz com eixos de medição">
+<defs>
+<linearGradient id="rice" x2=".3" y2="1"><stop stop-color="#fffde9"/><stop offset=".65" stop-color="#f1e4bc"/><stop offset="1" stop-color="#c8ad76"/></linearGradient>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r=".8" fill="#90ad90"/></pattern>
+</defs>
+<path fill="url(#dots)" opacity=".5" d="M0 0H320V180H0Z"/>
+<g transform="translate(160 90) rotate(-23)">
+<g id="grain">
+<path fill="url(#rice)" d="M-103 2C-98-34-43-43 4-41S98-26 103-3Q108 14 86 27C43 48-58 43-88 24Q-104 15-103 2"/>
+<path d="M-85 13 Q-38 35 72 19M-77-10Q0-41 86-10M-69 0Q3-18 73-7" fill="none" stroke="white" opacity=".55" stroke-width="2"/>
+</g>
+<path stroke="#a6d3ad" fill="none" d="M-111-52H111M-111-58V-46M111-58V-46M-118-41V41M-124-41H-112M-124 41H-112"/>
+</g></svg>
+<div aria-live="polite"><small id="state">Variedade estimada</small><h2 id="result">Aguardando dados</h2><p id="detail">O modelo distingue as variedades Cammeo e Osmancik.</p></div>
+</aside>
+</section>
+<footer>Grão &nbsp; / &nbsp; Classificação de arroz <a href="https://doi.org/10.24432/C5MW4Z">Dados da UCI ↗</a></footer>
+</main></body></html>
